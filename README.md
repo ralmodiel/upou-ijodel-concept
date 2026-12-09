@@ -2,6 +2,8 @@
 
 A static, all-in-browser reader and search for the open-access *International Journal on Open and Distance e-Learning* (IJODeL, ISSN 2467-7469, CC BY 4.0). Browse issues and topics, keyword + semantic search, maps of related articles, reading lists. Summaries, Q&As, tags and related-reading notes are AI-generated and must not be cited. Pending sign-off by the journal editors.
 
+**Live:** https://ralmodiel.github.io/upou-ijodel-concept/
+
 ## Run, build, test (in `web/`)
 
 ```sh
